@@ -81,9 +81,9 @@ export default assets
 export const teamData = [
   { name: 'Raghav Yadav', title: 'CEO & founder', image: 'https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200' },
   { name: 'Neeraj', title: 'Ads manager', image: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200' },
-  { name: 'Nikki', title: 'Vice president', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&h=200&auto=format&fit=crop' },
+  { name: 'Richa', title: 'Vice president', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&h=200&auto=format&fit=crop' },
   { name: 'Sandhya Yadav', title: 'Marketing & sales', image: 'https://randomuser.me/api/portraits/women/10.jpg' },
-  { name: 'Archita ', title: 'Content marketer', image: 'https://randomuser.me/api/portraits/women/11.jpg' },
+  { name: 'Priya', title: 'Content marketer', image: 'https://randomuser.me/api/portraits/women/11.jpg' },
   { name: 'Aman', title: 'Content writer', image: 'https://randomuser.me/api/portraits/men/9.jpg' },
   { name: 'Jarvis', title: 'Performance manager', image: 'https://randomuser.me/api/portraits/women/12.jpg' },
   { name: 'Nisha', title: 'Senior writer', image: 'https://randomuser.me/api/portraits/women/14.jpg' },
